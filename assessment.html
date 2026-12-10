@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your free check-in · YouMind × NPI</title>
+  <title>Your free check-in · YouMind × GBS</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
@@ -161,8 +161,8 @@
             <span>Your free</span>
             <em>check-in</em>
           </h1>
-          <p class="bespoke-sub">For athletes who came through NPI. Two short voice baselines, then five questions about sleep, pressure, focus and energy. It takes about 14 minutes, and your starter insight is free.</p>
-          <p class="npi-lockup"><span class="npi-mark"><span>YouMind</span> <span class="npi-x" aria-hidden="true">×</span> <b>NPI</b></span><span class="npi-code" id="codeChip"><img src="assets/icons/icon-27dc8bff5b07a4bc.svg" alt="" width="14" height="14">Code NPI applied</span></p>
+          <p class="bespoke-sub">For athletes who came through GBS. Two short voice baselines, then five questions about sleep, pressure, focus and energy. It takes about 14 minutes, and your starter insight is free.</p>
+          <p class="npi-lockup"><span class="npi-mark"><span>YouMind</span> <span class="npi-x" aria-hidden="true">×</span> <b>GBS</b></span><span class="npi-code" id="codeChip"><img src="assets/icons/icon-27dc8bff5b07a4bc.svg" alt="" width="14" height="14">Code GBS applied</span></p>
         </div>
             <div class="bespoke-aside" id="nativeAside">
           <p class="bespoke-aside-title">Use Your Native Language</p>
@@ -182,7 +182,7 @@
                 <span class="bespoke-card-icon" aria-hidden="true"><img src="assets/icons/speaking-head.svg" alt="" width="40" height="40"></span>
                 <div>
                   <h2>Let’s start with you</h2>
-                  <p class="bespoke-card-lead">Your starter insight goes to this email. Nobody else sees it: not NPI, not your coach, not your parents.</p>
+                  <p class="bespoke-card-lead">Your starter insight goes to this email. Nobody else sees it: not GBS, not your coach, not your parents.</p>
                 </div>
               </div>
               <form class="bespoke-form" id="bespokeForm" novalidate>
@@ -204,8 +204,8 @@
                     <input type="email" id="npi-parent-email" name="parent_email" placeholder="parent@example.com" autocomplete="off"></div>
                 </div>
                 <div class="bespoke-field"><label for="youmind-partner">Code</label>
-                  <input type="text" id="youmind-partner" name="code" value="NPI" autocomplete="off" spellcheck="false" aria-describedby="codeHelp"></div>
-                <p class="npi-field-help" id="codeHelp">Filled in from your NPI link. It gives you the free check-in.</p>
+                  <input type="text" id="youmind-partner" name="code" value="GBS" autocomplete="off" spellcheck="false" aria-describedby="codeHelp"></div>
+                <p class="npi-field-help" id="codeHelp">Filled in from your GBS link. It gives you the free check-in.</p>
                 <input type="hidden" id="npi-source" name="source" value="">
                 <p class="assess-error" id="detailsError" role="alert" hidden>Please check your details.</p>
                 <button type="submit" class="btn-explore protocol-btn-sm" id="youmind-start">
@@ -224,7 +224,7 @@
               </div>
               <p class="npi-gate-note">Nothing you typed has been saved.</p>
               <div class="npi-gate-actions">
-                <a class="btn-explore protocol-btn-sm" href="npi.html"><span>Back to the NPI page</span><span class="btn-explore-icon" aria-hidden="true"><svg class="icon-arrow-ne" width="18" height="18"><use href="#icon-arrow-ne"/></svg></span></a>
+                <a class="btn-explore protocol-btn-sm" href="gbs.html"><span>Back to the GBS page</span><span class="btn-explore-icon" aria-hidden="true"><svg class="icon-arrow-ne" width="18" height="18"><use href="#icon-arrow-ne"/></svg></span></a>
                 <button type="button" class="link-read npi-gate-back" data-gate-back>I typed my age wrong</button>
               </div>
             </div>
@@ -356,7 +356,7 @@
 
         <div class="bespoke-aside">
           <p class="bespoke-aside-title">Your results are yours</p>
-          <p>Your voice and answers are used only to build your profile and protocol. Nobody else sees them: not NPI, not coaches, colleges or recruiters, and not your parents. NPI only learns how many athletes signed up.</p>
+          <p>Your voice and answers are used only to build your profile and protocol. Nobody else sees them: not GBS, not coaches, colleges or recruiters, and not your parents. GBS only learns how many athletes signed up.</p>
           <p>Please review our <a href="https://youmind.org/terms-of-use-and-privacy-policy/">Terms of Use</a> and <a href="https://youmind.org/terms-of-use-and-privacy-policy/">Privacy Policy</a> for details.</p>
           <p><a href="https://youmind.org/wp-content/uploads/2026/02/Our-Validation-Methodology.pdf">Learn how</a> our system engineers and audits accuracy at every level.</p>
         </div>
@@ -421,7 +421,7 @@
     <div class="privacy-card">
       <span class="privacy-ico" aria-hidden="true"><img src="assets/icons/shield-check.svg" alt="" width="34" height="34"></span>
       <h2 id="privTitle">Your results stay yours</h2>
-      <p>Nobody else sees your answers or results: not NPI, not your coaches, not colleges or recruiters, and not your parents. Your voice is used only to build your profile and protocol.</p>
+      <p>Nobody else sees your answers or results: not GBS, not your coaches, not colleges or recruiters, and not your parents. Your voice is used only to build your profile and protocol.</p>
       <p class="privacy-sent">Your starter insight will be sent to <strong id="privacyEmail"></strong></p>
       <button type="button" class="btn-explore protocol-btn-sm" id="privacyGo">
         <span>I Understand, Begin</span>
@@ -984,8 +984,8 @@
       });
 
       /* Details form -> first question */
-      /* NPI: age first. Under 13 cannot take part; 13 to 17 need a parent's OK by email before the
-         check-in; 18 and over go straight on. Nobody else ever sees the results (not NPI, coaches or parents).
+      /* GBS: age first. Under 13 cannot take part; 13 to 17 need a parent's OK by email before the
+         check-in; 18 and over go straight on. Nobody else ever sees the results (not GBS, coaches or parents).
          Prototype: everything is kept in this browser; the real build saves it with the sign-up. */
       var NPI_KEY = 'ym_npi_person', CONSENT_KEY = 'ym_npi_consent';
       var cards = { young: $('youngCard'), consent: $('consentCard') };
@@ -1002,14 +1002,14 @@
       }
       ageInput.addEventListener('input', syncParentFields);
 
-      /* Code and source: filled from the NPI link; a typed code NPI counts too. */
+      /* Code and source: filled from the GBS link; a typed code GBS counts too. */
       (function () {
         var p = new URLSearchParams(location.search), code = $('youmind-partner');
         if (p.get('code')) code.value = String(p.get('code')).toUpperCase().slice(0, 20);
         function syncCode() {
-          var ok = code.value.trim().toUpperCase() === 'NPI';
+          var ok = ['GBS', 'NPI'].indexOf(code.value.trim().toUpperCase()) >= 0; // NPI: the old code, still printed
           $('codeChip').hidden = !ok;
-          if (ok && window.ymNpiSource) window.ymNpiSource.fromCode('NPI');
+          if (ok && window.ymNpiSource) window.ymNpiSource.fromCode('GBS');
           $('npi-source').value = window.ymNpiSource ? window.ymNpiSource.label() : '';
         }
         code.addEventListener('input', syncCode); syncCode();

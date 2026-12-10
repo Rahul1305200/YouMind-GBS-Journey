@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your starter insight · YouMind × NPI</title>
+  <title>Your starter insight · YouMind × GBS</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -986,7 +986,7 @@
             <button type="button" class="link-read" id="paywallClose">Not now</button>
             <a class="btn-explore protocol-btn-sm" id="npiPayLink" href="insight.html?paid=1&amp;payer=self"><span>Pay USD 49</span><span class="btn-explore-icon" aria-hidden="true"><svg class="icon-arrow-ne" width="18" height="18"><use href="#icon-arrow-ne"/></svg></span></a>
           </div>
-          <p class="npi-modal-note">Prototype: no real payment is taken. The real button opens Stripe checkout for the NPI price.</p>
+          <p class="npi-modal-note">Prototype: no real payment is taken. The real button opens Stripe checkout for the GBS price.</p>
         </div>
 
         <div id="npiPayMinor" hidden>
@@ -1607,7 +1607,7 @@
          flag is remembered in this browser. It is a front-end gate for the
          prototype — the real unlock has to come from the server once there is
          one (Stripe webhook / success session). */
-      /* NPI: the price is USD 49 once for 90 days. The prototype "pays" by coming back with ?paid=1;
+      /* GBS: the price is USD 49 once for 90 days. The prototype "pays" by coming back with ?paid=1;
          the real build sends the athlete (or the parent) to Stripe checkout and unlocks from the webhook. */
       const paywallModal = document.getElementById("paywallModal");
       const setPaid = (on) => {
@@ -2701,7 +2701,7 @@
     })();
   </script>
   <script>
-    /* NPI unlock: the same price for everyone; under 18 the payment link goes to the parent. */
+    /* GBS unlock: the same price for everyone; under 18 the payment link goes to the parent. */
     (function () {
       var person = null;
       try { person = JSON.parse(localStorage.getItem('ym_npi_person') || 'null'); } catch (e) { person = null; }

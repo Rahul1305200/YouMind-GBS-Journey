@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="x-apple-disable-message-reformatting">
-  <title>Your check-in is in · YouMind × NPI</title>
-  <!-- Sample email (YouMind × NPI prototype). Before sending: absolute https URLs for the logo, button image and links. -->
+  <title>Your check-in is in · YouMind × GBS</title>
+  <!-- Sample email (YouMind × GBS prototype). Before sending: absolute https URLs for the logo, button image and links. -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     body { margin: 0; padding: 0; background: #eafcfb; }
@@ -31,7 +31,7 @@
           <tr>
             <td align="center" style="background:#082725;border-radius:24px 24px 0 0;padding:26px 40px 24px;">
               <img src="../assets/065c9eb59e0f98fd.png" width="84" alt="YouMind" style="margin:0 auto;width:84px;height:auto;">
-              <p style="margin:12px 0 0;font-family:Inter,Arial,sans-serif;font-size:12px;line-height:16px;letter-spacing:0.12em;color:#9fb8b5;">OFFERED THROUGH <span style="color:#ffffff;font-weight:500;">NPI</span></p>
+              <p style="margin:12px 0 0;font-family:Inter,Arial,sans-serif;font-size:12px;line-height:16px;letter-spacing:0.12em;color:#9fb8b5;">OFFERED THROUGH <span style="color:#ffffff;font-weight:500;">GBS</span></p>
             </td>
           </tr>
 
@@ -58,7 +58,7 @@
 
           <tr>
             <td class="pad" align="center" style="background:#082725;border-radius:0 0 24px 24px;padding:28px 40px;font-family:Inter,Arial,sans-serif;">
-              <p style="margin:0 0 10px;font-size:12px;line-height:1.6;color:#9fb8b5;">YouMind is adjunctive: it supports training and any care you get. It is not a medical device and does not diagnose or treat any condition. A Pathway Partner resource, offered through NPI.</p>
+              <p style="margin:0 0 10px;font-size:12px;line-height:1.6;color:#9fb8b5;">YouMind is adjunctive: it supports training and any care you get. It is not a medical device and does not diagnose or treat any condition. A Pathway Partner resource, offered through GBS.</p>
               <p style="margin:0;font-size:12px;line-height:1.6;color:#9fb8b5;">&copy; 2026 YouMind&reg;. All rights reserved. &nbsp;·&nbsp; <a href="https://youmind.org/terms-of-use-and-privacy-policy/" style="color:#ffffff;text-decoration:underline;">Privacy Policy</a></p>
             </td>
           </tr>
@@ -77,7 +77,7 @@
       document.querySelectorAll('a.js-cta').forEach(function (a) {
         var href = a.getAttribute('href');
         if (location.search && href.indexOf('?') < 0) { var parts = href.split('#'); a.setAttribute('href', parts[0] + location.search + (parts[1] ? '#' + parts[1] : '')); }
-        var label = document.querySelector('.js-link'); if (label) label.textContent = 'youmind.org/npi/' + a.getAttribute('href').replace(/^\.\.\//, '').split('?')[0];
+        var label = document.querySelector('.js-link'); if (label) label.textContent = 'youmind.org/gbs/' + a.getAttribute('href').replace(/^\.\.\//, '').split('?')[0];
       });
     })();
   </script>
