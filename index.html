@@ -133,7 +133,7 @@
         <li><b>Nobody sees the results</b><span>Not GBS, not coaches, colleges or recruiters, and not parents. Parents give consent and pay; they get those emails and a receipt, nothing more.</span></li>
         <li><b>Free first, then one clear price</b><span>One free voice check-in and a starter insight per athlete, within the first 90 days. Then USD 49, once, for the full profile and a 90-day protocol. Nothing renews; under 18, the parent pays.</span></li>
         <li><b>Age decides the path</b><span>Under 13 can’t take part. 13 to 17 need a parent’s consent by email before the check-in. 18 and over consent for themselves.</span></li>
-        <li><b>Every sign-up is counted as GBS</b><span>Each QR code carries its own tag (<code>?src=gbs&amp;from=flyer</code>, <code>card</code> or <code>guide</code>). The first source is kept for 90 days and never overwritten; typing the code GBS also counts. The real build saves it with the sign-up and sends it to the CRM as lead source GBS.</span></li>
+        <li><b>Every sign-up is counted as GBS</b><span>Each QR code carries its own tag (<code>?src=gbs&amp;from=flyer</code>, <code>card</code> or <code>guide</code>). The first source is kept for 90 days and never overwritten; typing the code GBS also counts. Links and the code NPI printed before the rename still count as GBS. The real build saves it with the sign-up and sends it to the CRM as lead source GBS.</span></li>
       </ul>
     </div>
   </section>
@@ -146,6 +146,7 @@
       var ICON_MAIL = '<img src="assets/icons/icon-a46f944a15e51ade.svg" alt="" width="14" height="14">';
       var ARROW = '<span class="npi-cta-circle" aria-hidden="true"><img src="https://youmind.org/wp-content/plugins/youmind-custom-toolkit/assets/images/button-arrow.png" alt="" width="18" height="18"></span>';
       var STEPS = [
+        ['page', 'Locker', 'GBS flyer (print)', 'The US Letter flyer for the GBS athlete and parent lockers: the three steps, who sees results (no one), the QR code and the code GBS. Opens the print-ready PDF.', 'flyer/gbs-flyer-letter.pdf'],
         ['page', 'Everyone', 'GBS page', 'Where the QR code lands. The free check-in, the three steps from the flyer, who sees results (no one), a section for parents and questions. It remembers which item they scanned.', 'gbs.html?src=gbs&from=flyer'],
         ['page', 'Athlete', 'Check-in: about you', 'Name, email, age and sport, with code GBS filled in. Under 13 stops kindly. 13 to 17 add a parent’s name and email. 18 and over go straight to the voice steps.', 'assessment.html?src=gbs&from=flyer&code=GBS'],
         ['mail', 'Parent', 'Email A: consent request', 'Sent to the parent of a 13 to 17 year old. What the check-in is, what stays with the athlete, one button to agree.', 'emails/01-parent-consent.html'],

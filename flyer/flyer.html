@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>YouMind × GBS flyer (US Letter)</title>
+<!-- Print source for the GBS locker flyer. US Letter, 8.5 × 11 in (816 × 1056 CSS px).
+     YouMind site design system: Inter 400/500, brand teal #199a91, dark sections #0d313b.
+     Logo, photo and icons are YouMind's own (live site and D:\Youmind\Youmind\asset). -->
+<style>
+  @font-face { font-family: "Inter"; src: url("flyer-assets/inter-var.woff2") format("woff2"); font-weight: 300 800; font-display: block; }
+  @page { size: 8.5in 11in; margin: 0; }
+  :root {
+    --brand: #199a91; --brand-bright: #3fd9cf; --navy: #0d313b; --deep: #082725;
+    --ink: #031728; --gray: #565656; --ring: #e5ecee;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body { font-family: Inter, Arial, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; -webkit-font-smoothing: antialiased; }
+  .page { width: 816px; height: 1056px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+
+  /* Hero */
+  .hero { background: var(--navy); color: #fff; padding: 28px 48px 30px; display: grid; grid-template-columns: 1fr 250px; column-gap: 40px; }
+  .logo { grid-column: 1 / -1; height: 44px; width: auto; margin-bottom: 20px; }
+  .hero-copy { align-self: center; }
+  h1 { font-size: 43px; line-height: 1.07; font-weight: 500; letter-spacing: -0.03em; text-wrap: balance; }
+  h1 span { display: block; color: var(--brand-bright); }
+  .lead { margin-top: 18px; font-size: 16.5px; line-height: 1.55; color: rgba(236,247,249,.78); max-width: 34ch; }
+  .offer { margin-top: 14px; font-size: 17px; font-weight: 500; color: #fff; }
+  .photo { height: 262px; border-radius: 20px; overflow: hidden; background: #0a2a32; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
+
+  /* Body: two plain lists side by side */
+  .body { flex: 1; padding: 30px 48px 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; align-content: start; }
+  h2 { font-size: 13px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--brand); padding-bottom: 12px; border-bottom: 1px solid var(--ring); }
+  .list { list-style: none; }
+  .list li { display: grid; grid-template-columns: 34px 1fr; column-gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--ring); }
+  .list .n { margin-top: 0; font-size: 20px; line-height: 22px; font-weight: 500; color: var(--brand); }
+  .list img { width: 28px; height: 28px; object-fit: contain; margin-top: 1px; }
+  .list b { display: block; font-size: 17px; line-height: 1.3; font-weight: 500; color: #031728; }
+  .list span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.45; color: var(--gray); text-wrap: balance; }
+
+  /* Call to action: full-width dark band with the QR code */
+  .cta { background: linear-gradient(135deg, var(--navy) 0%, var(--deep) 100%); color: #fff; padding: 28px 48px 24px; }
+  .cta-main { display: grid; grid-template-columns: auto 1fr; column-gap: 32px; align-items: center; }
+  .cta h3 { font-size: 30px; line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; }
+  .cta p { margin-top: 10px; font-size: 15px; line-height: 1.5; color: rgba(236,247,249,.75); }
+  .cta .url { margin-top: 2px; font-size: 26px; line-height: 1.2; font-weight: 500; letter-spacing: -0.01em; color: var(--brand-bright); }
+  .cta .meta { margin-top: 16px; display: flex; align-items: center; gap: 12px; font-size: 15px; color: rgba(236,247,249,.75); }
+  .cta .meta b { display: inline-block; padding: 4px 14px; font-size: 22px; line-height: 1.2; font-weight: 600; letter-spacing: .16em; color: #fff; border: 1.5px solid var(--brand-bright); border-radius: 6px; }
+  .qr { width: 160px; height: 160px; display: block; background: #fff; border-radius: 8px; image-rendering: pixelated; }
+  .foot { margin-top: 20px; padding-top: 14px; border-top: 1px solid rgba(236,247,249,.16); display: flex; justify-content: space-between; gap: 32px; font-size: 11px; line-height: 1.5; color: rgba(236,247,249,.6); }
+  .foot p:last-child { text-align: right; white-space: nowrap; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <img class="logo" src="flyer-assets/logo-white.png" alt="YouMind">
+    <div class="hero-copy">
+      <h1>Pressure is part of the game. <span>Recovery is part of training.</span></h1>
+      <p class="lead">Your Global Baseline Score (GBS) shows where your body is. YouMind adds the other side.</p>
+      <p class="offer">One free check-in for every GBS athlete.</p>
+    </div>
+    <div class="photo"><img src="flyer-assets/athlete.webp" alt="Track athlete standing in a stadium"></div>
+  </header>
+
+  <section class="body">
+    <div>
+      <h2>How it works</h2>
+      <ol class="list">
+        <li><span class="n">1</span><div><b>Talk for about 14 minutes</b><span>A voice check-in on your own phone.</span></div></li>
+        <li><span class="n">2</span><div><b>Get your starter insight, free</b><span>Emailed in 15 minutes. No card needed.</span></div></li>
+        <li><span class="n">3</span><div><b>Want more? USD 49, once</b><span>Full profile and a 90-day sound protocol. Nothing renews.</span></div></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Good to know</h2>
+      <ul class="list">
+        <li><img src="flyer-assets/icon-c12b61eea74974a6.svg" alt=""><div><b>One free check-in</b><span>Per athlete, in your first 90 days.</span></div></li>
+        <li><img src="flyer-assets/icon-b87c9eca5956af0d.svg" alt=""><div><b>Ages 13 and over</b><span>Under 18, a parent says yes first.</span></div></li>
+        <li><img src="flyer-assets/icon-e5b37ba9492fbe3d.svg" alt=""><div><b>Only you see your results</b><span>Not GBS, coaches, colleges, recruiters or parents.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="cta">
+    <div class="cta-main">
+      <img class="qr" src="gbs-qr.svg" alt="QR code that opens youmind.org/elite-athletics/gbs">
+      <div>
+        <h3>Start your free check-in</h3>
+        <p>Scan this code with your phone camera, or type this link:</p>
+        <p class="url">youmind.org/elite-athletics/gbs</p>
+        <p class="meta">Asked for a code? Enter <b>GBS</b></p>
+      </div>
+    </div>
+    <div class="foot">
+      <p>YouMind® is adjunctive: it supports your training and any care you get. It does not diagnose or treat anything. Patent pending.</p>
+      <p>A Pathway Partner resource,<br>offered through GBS</p>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

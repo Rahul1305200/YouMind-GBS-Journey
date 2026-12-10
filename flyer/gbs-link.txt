@@ -1,0 +1,4 @@
+Printed link: youmind.org/elite-athletics/gbs
+QR code opens: https://youmind.org/elite-athletics/gbs/?utm_source=gbs&utm_medium=print&utm_campaign=gbs-locker
+Code: GBS (the old code NPI still counts)
+The old address youmind.org/elite-athletics/npi/ must keep redirecting to the new page, so QR codes already printed still work.
